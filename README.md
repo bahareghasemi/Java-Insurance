@@ -1,2 +1,2 @@
 # Java-Insurance-Management
-Java, J2EE, MySQL
+Insurance management application built with Java, J2EE and MySQL.
